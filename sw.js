@@ -1,8 +1,8 @@
 // made by scripts/make-iphone-app.mjs
 // skipWaiting: the app loads completely at start, so a new version can take over at once and is used from the next opening
 // ignoreVary: some hosts label files in a way that would stop the phone finding its own copy without internet
-const NAME = 'money-record-1266262d0070';
-const FILES = ["./","icon-180.png","icon-512.png","index-BpX-bfE_.css","index-CsmQTeYm.js","manifest.webmanifest"];
+const NAME = 'money-record-830d82fe3d7f';
+const FILES = ["./","icon-180.png","icon-512.png","index-BpX-bfE_.css","index-D86hC6EB.js","manifest.webmanifest"];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(NAME).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k.startsWith('money-record-') && k !== NAME) await caches.delete(k);
